@@ -128,6 +128,35 @@ To send in the other direction, stop H1 and H2, start H1 as a listener with
 The default route uses RB. Change the two documented route entries and restart
 the routers to test the path through RC. Stop listener processes with Ctrl+C.
 
+## Comparing routes
+
+Use `--compare` to send repeated echo probes and log a summary with received
+and lost probes, success and loss percentages, RTT range and average, and
+payload matches or mismatches. For example, with the routers configured for
+RB, start H2 as the receiver:
+
+```
+python3 host.py H2 --run route-test
+```
+
+In another terminal, run the comparison from H1:
+
+```
+python3 host.py H1 --send-to 2 --compare --count 10 --interval 0.1 --route-label RB --run route-test
+```
+
+To test the reverse direction, stop the H2 listener, start H1 as a listener
+with the same `--run` name, and run:
+
+```
+python3 host.py H2 --send-to 1 --compare --count 10 --interval 0.1 --route-label RB --run route-test
+```
+
+Then configure RA and RD to use RC as described above, restart the routers,
+and repeat both comparisons with `--route-label RC`. Compare the labeled
+`SUMMARY` log entries for the two routes. `--timeout` optionally sets the
+maximum wait for each echo reply; its default is 2 seconds.
+
 ## Network conditions and logs
 
 ### Packet loss and delay on a link
@@ -162,7 +191,7 @@ Every device logs one line per event, with this information:
 - `run`: the run name, given with `--run` (default `run`)
 - `time`: date and time with milliseconds
 - `device`: who wrote the line
-- `event`: SEND, RECV, FWD, DROP, TIMEOUT, OK or CONDITION
+- `event`: SEND, RECV, FWD, DROP, TIMEOUT, OK, TEST, SUMMARY or CONDITION
 - `id`, `type`, `src`, `dst`, `hop`: the packet's message id, message type, virtual source, virtual destination and hop limit
 - `next_hop`: where the packet was sent (on SEND, FWD and link DROP lines)
 - `note`: the reason for a DROP, the payload on a RECV, etc.

@@ -191,7 +191,8 @@ def run_comparison(
 
 """
 RUN TRANSFER
-- Runs one reliable (stop-and-wait) transfer from the command line options
+- Runs one transfer from the command line options:
+  stop-and-wait (--reliable) or the best-effort baseline (--best-effort)
 - Logs a SUMMARY line at the end and exits with code 1 if the transfer FAILED
 - reliable.py is imported here and not at the top, because reliable.py imports from host.py
 """
@@ -200,12 +201,20 @@ def run_transfer(device_name, config, server_socket, args):
 
     messages = reliable.generate_messages(args.count)
     run_id = args.run_id if args.run_id is not None else reliable.make_run_id()
+    rate = args.rate if args.rate is not None else reliable.DEFAULT_RATE
 
-    stats = reliable.send_reliable(
-        device_name, config, server_socket, args.send_to, messages, run_id,
-        timeout=args.timeout if args.timeout is not None else reliable.DEFAULT_TIMEOUT,
-        max_retries=args.max_retries,
-    )
+    if args.best_effort:
+        stats = reliable.send_best_effort(
+            device_name, config, server_socket, args.send_to, messages, run_id, rate=rate,
+        )
+    else:
+        stats = reliable.send_reliable(
+            device_name, config, server_socket, args.send_to, messages, run_id,
+            timeout=args.timeout if args.timeout is not None else reliable.DEFAULT_TIMEOUT,
+            max_retries=args.max_retries,
+            rate=rate,
+            drop_data_seq=args.drop_data_seq,
+        )
 
     log_event(device_name, "SUMMARY", note=reliable.summary_line(stats))
     if stats["status"] == "FAILED":
@@ -229,6 +238,9 @@ def main():
     )
     parser.add_argument("--max-retries", type=int, default=5, help="retransmissions per message before failing")
     parser.add_argument("--run-id", type=int, help="16 bit run id (default: taken from the clock)")
+    parser.add_argument("--best-effort", action="store_true", help="send --count messages once each, no ACKs (baseline)")
+    parser.add_argument("--rate", type=float, help="max new messages per second (default 20)")
+    parser.add_argument("--drop-data-seq", type=int, help="lose the first send of this seq on purpose (--reliable only)")
     parser.add_argument(
         "--compare",
         action="store_true",
@@ -250,6 +262,12 @@ def main():
         parser.error("--compare and --reliable cannot be used together")
     if args.compare and args.send_to is None:
         parser.error("--compare requires --send-to")
+    if args.best_effort and (args.reliable or args.compare):
+        parser.error("--best-effort can't be used with --reliable or --compare")
+    if args.rate is not None and args.rate <= 0:
+        parser.error("--rate must be greater than zero")
+    if args.drop_data_seq is not None and not args.reliable:
+        parser.error("--drop-data-seq only works with --reliable")
 
     device_name, config, server_socket = start(args.device_name, "host", args.run)
     if args.send_to is not None:
@@ -257,7 +275,7 @@ def main():
         if args.send_to not in known_addresses:
             parser.error(f"unknown destination virtual address: {args.send_to}")
 
-        if args.reliable:
+        if args.reliable or args.best_effort:
             run_transfer(device_name, config, server_socket, args)
             return
 

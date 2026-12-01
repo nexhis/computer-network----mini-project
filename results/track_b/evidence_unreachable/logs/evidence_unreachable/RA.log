@@ -1,0 +1,13 @@
+run=evidence_unreachable time=2026-12-01T15:37:43.295 device=RA event=CONDITION next_hop=RB note=link=RA->RB loss=0.0 delay=0.0 seed=1
+run=evidence_unreachable time=2026-12-01T15:37:44.119 device=RA event=RECV id=3434545153 type=DATA src=1 dst=2 hop=16
+run=evidence_unreachable time=2026-12-01T15:37:44.119 device=RA event=FWD id=3434545153 type=DATA src=1 dst=2 hop=15 next_hop=RB
+run=evidence_unreachable time=2026-12-01T15:37:45.121 device=RA event=RECV id=3434545153 type=DATA src=1 dst=2 hop=16
+run=evidence_unreachable time=2026-12-01T15:37:45.121 device=RA event=FWD id=3434545153 type=DATA src=1 dst=2 hop=15 next_hop=RB
+run=evidence_unreachable time=2026-12-01T15:37:46.123 device=RA event=RECV id=3434545153 type=DATA src=1 dst=2 hop=16
+run=evidence_unreachable time=2026-12-01T15:37:46.124 device=RA event=FWD id=3434545153 type=DATA src=1 dst=2 hop=15 next_hop=RB
+run=evidence_unreachable time=2026-12-01T15:37:47.126 device=RA event=RECV id=3434545153 type=DATA src=1 dst=2 hop=16
+run=evidence_unreachable time=2026-12-01T15:37:47.126 device=RA event=FWD id=3434545153 type=DATA src=1 dst=2 hop=15 next_hop=RB
+run=evidence_unreachable time=2026-12-01T15:37:48.129 device=RA event=RECV id=3434545153 type=DATA src=1 dst=2 hop=16
+run=evidence_unreachable time=2026-12-01T15:37:48.129 device=RA event=FWD id=3434545153 type=DATA src=1 dst=2 hop=15 next_hop=RB
+run=evidence_unreachable time=2026-12-01T15:37:49.131 device=RA event=RECV id=3434545153 type=DATA src=1 dst=2 hop=16
+run=evidence_unreachable time=2026-12-01T15:37:49.131 device=RA event=FWD id=3434545153 type=DATA src=1 dst=2 hop=15 next_hop=RB

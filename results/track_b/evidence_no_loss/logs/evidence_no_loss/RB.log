@@ -1,0 +1,41 @@
+run=evidence_no_loss time=2026-12-01T15:37:20.169 device=RB event=CONDITION next_hop=RA note=link=RB->RA loss=0.0 delay=0.0 seed=101
+run=evidence_no_loss time=2026-12-01T15:37:21.005 device=RB event=RECV id=1919746049 type=DATA src=1 dst=2 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.005 device=RB event=FWD id=1919746049 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=evidence_no_loss time=2026-12-01T15:37:21.006 device=RB event=RECV id=1919746049 type=ACK src=2 dst=1 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.007 device=RB event=FWD id=1919746049 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.060 device=RB event=RECV id=1919746050 type=DATA src=1 dst=2 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.060 device=RB event=FWD id=1919746050 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=evidence_no_loss time=2026-12-01T15:37:21.061 device=RB event=RECV id=1919746050 type=ACK src=2 dst=1 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.061 device=RB event=FWD id=1919746050 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.107 device=RB event=RECV id=1919746051 type=DATA src=1 dst=2 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.107 device=RB event=FWD id=1919746051 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=evidence_no_loss time=2026-12-01T15:37:21.108 device=RB event=RECV id=1919746051 type=ACK src=2 dst=1 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.108 device=RB event=FWD id=1919746051 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.157 device=RB event=RECV id=1919746052 type=DATA src=1 dst=2 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.157 device=RB event=FWD id=1919746052 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=evidence_no_loss time=2026-12-01T15:37:21.158 device=RB event=RECV id=1919746052 type=ACK src=2 dst=1 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.158 device=RB event=FWD id=1919746052 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.207 device=RB event=RECV id=1919746053 type=DATA src=1 dst=2 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.208 device=RB event=FWD id=1919746053 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=evidence_no_loss time=2026-12-01T15:37:21.209 device=RB event=RECV id=1919746053 type=ACK src=2 dst=1 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.209 device=RB event=FWD id=1919746053 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.259 device=RB event=RECV id=1919746054 type=DATA src=1 dst=2 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.260 device=RB event=FWD id=1919746054 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=evidence_no_loss time=2026-12-01T15:37:21.261 device=RB event=RECV id=1919746054 type=ACK src=2 dst=1 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.261 device=RB event=FWD id=1919746054 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.307 device=RB event=RECV id=1919746055 type=DATA src=1 dst=2 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.307 device=RB event=FWD id=1919746055 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=evidence_no_loss time=2026-12-01T15:37:21.309 device=RB event=RECV id=1919746055 type=ACK src=2 dst=1 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.309 device=RB event=FWD id=1919746055 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.361 device=RB event=RECV id=1919746056 type=DATA src=1 dst=2 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.361 device=RB event=FWD id=1919746056 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=evidence_no_loss time=2026-12-01T15:37:21.363 device=RB event=RECV id=1919746056 type=ACK src=2 dst=1 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.363 device=RB event=FWD id=1919746056 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.411 device=RB event=RECV id=1919746057 type=DATA src=1 dst=2 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.412 device=RB event=FWD id=1919746057 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=evidence_no_loss time=2026-12-01T15:37:21.414 device=RB event=RECV id=1919746057 type=ACK src=2 dst=1 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.414 device=RB event=FWD id=1919746057 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.461 device=RB event=RECV id=1919746058 type=DATA src=1 dst=2 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.461 device=RB event=FWD id=1919746058 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=evidence_no_loss time=2026-12-01T15:37:21.463 device=RB event=RECV id=1919746058 type=ACK src=2 dst=1 hop=15
+run=evidence_no_loss time=2026-12-01T15:37:21.463 device=RB event=FWD id=1919746058 type=ACK src=2 dst=1 hop=14 next_hop=RA

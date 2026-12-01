@@ -1,0 +1,32 @@
+run=evidence_no_loss time=2026-12-01T15:37:21.005 device=H1 event=SEND id=1919746049 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.007 device=H1 event=RECV id=1919746049 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=evidence_no_loss time=2026-12-01T15:37:21.007 device=H1 event=OK id=1919746049 type=DATA src=1 dst=2 hop=16 note=seq=1/10 acknowledged
+run=evidence_no_loss time=2026-12-01T15:37:21.060 device=H1 event=SEND id=1919746050 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.062 device=H1 event=RECV id=1919746050 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=evidence_no_loss time=2026-12-01T15:37:21.062 device=H1 event=OK id=1919746050 type=DATA src=1 dst=2 hop=16 note=seq=2/10 acknowledged
+run=evidence_no_loss time=2026-12-01T15:37:21.106 device=H1 event=SEND id=1919746051 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.109 device=H1 event=RECV id=1919746051 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=evidence_no_loss time=2026-12-01T15:37:21.109 device=H1 event=OK id=1919746051 type=DATA src=1 dst=2 hop=16 note=seq=3/10 acknowledged
+run=evidence_no_loss time=2026-12-01T15:37:21.156 device=H1 event=SEND id=1919746052 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.159 device=H1 event=RECV id=1919746052 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=evidence_no_loss time=2026-12-01T15:37:21.159 device=H1 event=OK id=1919746052 type=DATA src=1 dst=2 hop=16 note=seq=4/10 acknowledged
+run=evidence_no_loss time=2026-12-01T15:37:21.206 device=H1 event=SEND id=1919746053 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.209 device=H1 event=RECV id=1919746053 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=evidence_no_loss time=2026-12-01T15:37:21.209 device=H1 event=OK id=1919746053 type=DATA src=1 dst=2 hop=16 note=seq=5/10 acknowledged
+run=evidence_no_loss time=2026-12-01T15:37:21.257 device=H1 event=SEND id=1919746054 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.262 device=H1 event=RECV id=1919746054 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=evidence_no_loss time=2026-12-01T15:37:21.262 device=H1 event=OK id=1919746054 type=DATA src=1 dst=2 hop=16 note=seq=6/10 acknowledged
+run=evidence_no_loss time=2026-12-01T15:37:21.305 device=H1 event=SEND id=1919746055 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.309 device=H1 event=RECV id=1919746055 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=evidence_no_loss time=2026-12-01T15:37:21.309 device=H1 event=OK id=1919746055 type=DATA src=1 dst=2 hop=16 note=seq=7/10 acknowledged
+run=evidence_no_loss time=2026-12-01T15:37:21.360 device=H1 event=SEND id=1919746056 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.364 device=H1 event=RECV id=1919746056 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=evidence_no_loss time=2026-12-01T15:37:21.364 device=H1 event=OK id=1919746056 type=DATA src=1 dst=2 hop=16 note=seq=8/10 acknowledged
+run=evidence_no_loss time=2026-12-01T15:37:21.410 device=H1 event=SEND id=1919746057 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.415 device=H1 event=RECV id=1919746057 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=evidence_no_loss time=2026-12-01T15:37:21.415 device=H1 event=OK id=1919746057 type=DATA src=1 dst=2 hop=16 note=seq=9/10 acknowledged
+run=evidence_no_loss time=2026-12-01T15:37:21.460 device=H1 event=SEND id=1919746058 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_no_loss time=2026-12-01T15:37:21.464 device=H1 event=RECV id=1919746058 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=evidence_no_loss time=2026-12-01T15:37:21.464 device=H1 event=OK id=1919746058 type=DATA src=1 dst=2 hop=16 note=seq=10/10 acknowledged
+run=evidence_no_loss time=2026-12-01T15:37:21.464 device=H1 event=DONE note=run_id=29293 all 10 messages acknowledged
+run=evidence_no_loss time=2026-12-01T15:37:21.465 device=H1 event=SUMMARY note=mode=stop-and-wait run_id=29293 status=DONE messages=10 acked=10 sent=10 retransmissions=0 elapsed=0.460s

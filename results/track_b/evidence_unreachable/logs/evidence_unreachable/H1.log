@@ -1,0 +1,19 @@
+run=evidence_unreachable time=2026-12-01T15:37:44.119 device=H1 event=SEND id=3434545153 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_unreachable time=2026-12-01T15:37:45.120 device=H1 event=TIMEOUT id=3434545153 type=DATA src=1 dst=2 hop=16 note=seq=1 no ack after 1s
+run=evidence_unreachable time=2026-12-01T15:37:45.120 device=H1 event=RETX id=3434545153 type=DATA src=1 dst=2 hop=16 note=seq=1 retry 1/5
+run=evidence_unreachable time=2026-12-01T15:37:45.121 device=H1 event=SEND id=3434545153 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_unreachable time=2026-12-01T15:37:46.121 device=H1 event=TIMEOUT id=3434545153 type=DATA src=1 dst=2 hop=16 note=seq=1 no ack after 1s
+run=evidence_unreachable time=2026-12-01T15:37:46.122 device=H1 event=RETX id=3434545153 type=DATA src=1 dst=2 hop=16 note=seq=1 retry 2/5
+run=evidence_unreachable time=2026-12-01T15:37:46.123 device=H1 event=SEND id=3434545153 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_unreachable time=2026-12-01T15:37:47.124 device=H1 event=TIMEOUT id=3434545153 type=DATA src=1 dst=2 hop=16 note=seq=1 no ack after 1s
+run=evidence_unreachable time=2026-12-01T15:37:47.125 device=H1 event=RETX id=3434545153 type=DATA src=1 dst=2 hop=16 note=seq=1 retry 3/5
+run=evidence_unreachable time=2026-12-01T15:37:47.126 device=H1 event=SEND id=3434545153 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_unreachable time=2026-12-01T15:37:48.127 device=H1 event=TIMEOUT id=3434545153 type=DATA src=1 dst=2 hop=16 note=seq=1 no ack after 1s
+run=evidence_unreachable time=2026-12-01T15:37:48.128 device=H1 event=RETX id=3434545153 type=DATA src=1 dst=2 hop=16 note=seq=1 retry 4/5
+run=evidence_unreachable time=2026-12-01T15:37:48.128 device=H1 event=SEND id=3434545153 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_unreachable time=2026-12-01T15:37:49.130 device=H1 event=TIMEOUT id=3434545153 type=DATA src=1 dst=2 hop=16 note=seq=1 no ack after 1s
+run=evidence_unreachable time=2026-12-01T15:37:49.130 device=H1 event=RETX id=3434545153 type=DATA src=1 dst=2 hop=16 note=seq=1 retry 5/5
+run=evidence_unreachable time=2026-12-01T15:37:49.131 device=H1 event=SEND id=3434545153 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=evidence_unreachable time=2026-12-01T15:37:50.132 device=H1 event=TIMEOUT id=3434545153 type=DATA src=1 dst=2 hop=16 note=seq=1 no ack after 1s
+run=evidence_unreachable time=2026-12-01T15:37:50.133 device=H1 event=FAIL id=3434545153 type=DATA src=1 dst=2 hop=16 note=seq=1 unacknowledged after 5 retransmissions, giving up
+run=evidence_unreachable time=2026-12-01T15:37:50.133 device=H1 event=SUMMARY note=mode=stop-and-wait run_id=52407 status=FAILED messages=10 acked=0 sent=6 retransmissions=5 elapsed=6.014s

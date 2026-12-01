@@ -1,6 +1,7 @@
 import csv
 import json
 import os
+import shutil
 import statistics
 import subprocess
 import sys
@@ -74,6 +75,8 @@ RUN ONE
 def run_one(mode, loss, seed):
     run = f"{mode}_loss{int(loss * 100)}_seed{seed}"
     folder = os.path.join(OUT, run)
+    #the logger appends, so remove the logs of an older run first
+    shutil.rmtree(os.path.join(folder, "logs"), ignore_errors=True)
     os.makedirs(folder, exist_ok=True)
     with open(os.path.join(folder, "topology.json"), "w") as file:
         json.dump(make_topology(loss, seed), file, indent=2)

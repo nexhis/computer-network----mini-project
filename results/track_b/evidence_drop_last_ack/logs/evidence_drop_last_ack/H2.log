@@ -1,0 +1,25 @@
+run=evidence_drop_last_ack time=2026-12-01T15:37:36.739 device=H2 event=DELIVER id=2950758401 type=DATA src=1 dst=2 hop=13 note=run=45025 seq=1 text='msg 1'
+run=evidence_drop_last_ack time=2026-12-01T15:37:36.739 device=H2 event=SEND id=2950758401 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=evidence_drop_last_ack time=2026-12-01T15:37:36.791 device=H2 event=DELIVER id=2950758402 type=DATA src=1 dst=2 hop=13 note=run=45025 seq=2 text='msg 2'
+run=evidence_drop_last_ack time=2026-12-01T15:37:36.791 device=H2 event=SEND id=2950758402 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=evidence_drop_last_ack time=2026-12-01T15:37:36.841 device=H2 event=DELIVER id=2950758403 type=DATA src=1 dst=2 hop=13 note=run=45025 seq=3 text='msg 3'
+run=evidence_drop_last_ack time=2026-12-01T15:37:36.841 device=H2 event=SEND id=2950758403 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=evidence_drop_last_ack time=2026-12-01T15:37:36.894 device=H2 event=DELIVER id=2950758404 type=DATA src=1 dst=2 hop=13 note=run=45025 seq=4 text='msg 4'
+run=evidence_drop_last_ack time=2026-12-01T15:37:36.894 device=H2 event=SEND id=2950758404 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=evidence_drop_last_ack time=2026-12-01T15:37:36.942 device=H2 event=DELIVER id=2950758405 type=DATA src=1 dst=2 hop=13 note=run=45025 seq=5 text='msg 5'
+run=evidence_drop_last_ack time=2026-12-01T15:37:36.942 device=H2 event=SEND id=2950758405 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=evidence_drop_last_ack time=2026-12-01T15:37:36.993 device=H2 event=DELIVER id=2950758406 type=DATA src=1 dst=2 hop=13 note=run=45025 seq=6 text='msg 6'
+run=evidence_drop_last_ack time=2026-12-01T15:37:36.994 device=H2 event=SEND id=2950758406 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=evidence_drop_last_ack time=2026-12-01T15:37:37.045 device=H2 event=DELIVER id=2950758407 type=DATA src=1 dst=2 hop=13 note=run=45025 seq=7 text='msg 7'
+run=evidence_drop_last_ack time=2026-12-01T15:37:37.045 device=H2 event=SEND id=2950758407 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=evidence_drop_last_ack time=2026-12-01T15:37:37.092 device=H2 event=DELIVER id=2950758408 type=DATA src=1 dst=2 hop=13 note=run=45025 seq=8 text='msg 8'
+run=evidence_drop_last_ack time=2026-12-01T15:37:37.092 device=H2 event=SEND id=2950758408 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=evidence_drop_last_ack time=2026-12-01T15:37:37.144 device=H2 event=DELIVER id=2950758409 type=DATA src=1 dst=2 hop=13 note=run=45025 seq=9 text='msg 9'
+run=evidence_drop_last_ack time=2026-12-01T15:37:37.145 device=H2 event=SEND id=2950758409 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=evidence_drop_last_ack time=2026-12-01T15:37:37.191 device=H2 event=DELIVER id=2950758410 type=DATA src=1 dst=2 hop=13 note=run=45025 seq=10 text='msg 10'
+run=evidence_drop_last_ack time=2026-12-01T15:37:37.191 device=H2 event=DROP id=2950758410 type=ACK src=2 dst=1 hop=16 note=ACK for seq=10 dropped on purpose
+run=evidence_drop_last_ack time=2026-12-01T15:37:37.192 device=H2 event=WAIT_AFTER_LAST note=last message delivered, staying up 6s
+run=evidence_drop_last_ack time=2026-12-01T15:37:38.194 device=H2 event=DUP id=2950758410 type=DATA src=1 dst=2 hop=13 note=run=45025 seq=10 sending ACK again
+run=evidence_drop_last_ack time=2026-12-01T15:37:38.194 device=H2 event=SEND id=2950758410 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=evidence_drop_last_ack time=2026-12-01T15:37:43.193 device=H2 event=CLOSED note=delivered 10 messages
+run=evidence_drop_last_ack time=2026-12-01T15:37:43.194 device=H2 event=SUMMARY note=mode=stop-and-wait run_id=45025 total=10 delivered=10 complete=yes duplicates=1

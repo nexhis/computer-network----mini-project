@@ -1,5 +1,7 @@
 #log files made by running the devices (logs/<run>/<device>.log)
 logs/
+#but keep the logs of the Track B comparison runs (evidence)
+!results/track_b/*/logs/
 
 #python bytecode
 __pycache__/

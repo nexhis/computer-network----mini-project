@@ -1,0 +1,221 @@
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:34.960 device=RB event=CONDITION next_hop=RA note=link=RB->RA loss=0.05 delay=0.0 seed=101
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.790 device=RB event=RECV id=2221801473 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.790 device=RB event=FWD id=2221801473 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.791 device=RB event=RECV id=2221801473 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.791 device=RB event=FWD id=2221801473 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.844 device=RB event=RECV id=2221801474 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.844 device=RB event=FWD id=2221801474 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.844 device=RB event=RECV id=2221801474 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.844 device=RB event=FWD id=2221801474 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.894 device=RB event=RECV id=2221801475 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.894 device=RB event=FWD id=2221801475 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.895 device=RB event=RECV id=2221801475 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.895 device=RB event=FWD id=2221801475 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.944 device=RB event=RECV id=2221801476 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.944 device=RB event=FWD id=2221801476 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.945 device=RB event=RECV id=2221801476 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.945 device=RB event=FWD id=2221801476 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.993 device=RB event=RECV id=2221801477 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.993 device=RB event=FWD id=2221801477 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.994 device=RB event=RECV id=2221801477 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:35.995 device=RB event=FWD id=2221801477 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.044 device=RB event=RECV id=2221801478 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.044 device=RB event=FWD id=2221801478 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.046 device=RB event=RECV id=2221801478 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.046 device=RB event=FWD id=2221801478 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.092 device=RB event=RECV id=2221801479 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.092 device=RB event=FWD id=2221801479 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.093 device=RB event=RECV id=2221801479 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.093 device=RB event=FWD id=2221801479 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.144 device=RB event=RECV id=2221801480 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.144 device=RB event=FWD id=2221801480 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.145 device=RB event=RECV id=2221801480 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.146 device=RB event=FWD id=2221801480 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.196 device=RB event=RECV id=2221801481 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.197 device=RB event=FWD id=2221801481 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.198 device=RB event=RECV id=2221801481 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:36.198 device=RB event=FWD id=2221801481 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:37.248 device=RB event=RECV id=2221801482 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:37.248 device=RB event=FWD id=2221801482 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:37.250 device=RB event=RECV id=2221801482 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:37.250 device=RB event=FWD id=2221801482 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:37.251 device=RB event=RECV id=2221801483 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:37.252 device=RB event=FWD id=2221801483 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:37.253 device=RB event=RECV id=2221801483 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:37.253 device=RB event=FWD id=2221801483 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:37.308 device=RB event=RECV id=2221801484 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:37.308 device=RB event=FWD id=2221801484 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:37.309 device=RB event=RECV id=2221801484 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:37.310 device=RB event=FWD id=2221801484 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.356 device=RB event=RECV id=2221801485 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.357 device=RB event=FWD id=2221801485 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.359 device=RB event=RECV id=2221801485 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.359 device=RB event=FWD id=2221801485 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.360 device=RB event=RECV id=2221801486 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.360 device=RB event=FWD id=2221801486 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.362 device=RB event=RECV id=2221801486 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.362 device=RB event=FWD id=2221801486 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.416 device=RB event=RECV id=2221801487 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.416 device=RB event=FWD id=2221801487 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.417 device=RB event=RECV id=2221801487 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.418 device=RB event=FWD id=2221801487 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.467 device=RB event=RECV id=2221801488 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.467 device=RB event=FWD id=2221801488 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.469 device=RB event=RECV id=2221801488 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.469 device=RB event=FWD id=2221801488 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.516 device=RB event=RECV id=2221801489 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.516 device=RB event=FWD id=2221801489 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.517 device=RB event=RECV id=2221801489 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:38.517 device=RB event=FWD id=2221801489 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.571 device=RB event=RECV id=2221801490 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.571 device=RB event=FWD id=2221801490 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.573 device=RB event=RECV id=2221801490 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.573 device=RB event=FWD id=2221801490 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.574 device=RB event=RECV id=2221801491 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.574 device=RB event=FWD id=2221801491 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.576 device=RB event=RECV id=2221801491 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.576 device=RB event=FWD id=2221801491 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.628 device=RB event=RECV id=2221801492 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.628 device=RB event=FWD id=2221801492 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.630 device=RB event=RECV id=2221801492 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.630 device=RB event=FWD id=2221801492 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.678 device=RB event=RECV id=2221801493 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.679 device=RB event=FWD id=2221801493 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.680 device=RB event=RECV id=2221801493 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.680 device=RB event=FWD id=2221801493 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.728 device=RB event=RECV id=2221801494 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.729 device=RB event=FWD id=2221801494 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.730 device=RB event=RECV id=2221801494 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:40.731 device=RB event=FWD id=2221801494 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.782 device=RB event=RECV id=2221801495 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.782 device=RB event=FWD id=2221801495 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.783 device=RB event=RECV id=2221801495 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.783 device=RB event=FWD id=2221801495 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.785 device=RB event=RECV id=2221801496 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.786 device=RB event=FWD id=2221801496 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.787 device=RB event=RECV id=2221801496 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.787 device=RB event=FWD id=2221801496 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.840 device=RB event=RECV id=2221801497 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.840 device=RB event=FWD id=2221801497 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.842 device=RB event=RECV id=2221801497 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.843 device=RB event=FWD id=2221801497 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.885 device=RB event=RECV id=2221801498 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.886 device=RB event=FWD id=2221801498 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.886 device=RB event=RECV id=2221801498 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.887 device=RB event=FWD id=2221801498 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.941 device=RB event=RECV id=2221801499 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.941 device=RB event=FWD id=2221801499 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.942 device=RB event=RECV id=2221801499 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.942 device=RB event=FWD id=2221801499 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.986 device=RB event=RECV id=2221801500 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.986 device=RB event=FWD id=2221801500 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.987 device=RB event=RECV id=2221801500 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:41.987 device=RB event=FWD id=2221801500 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:42.036 device=RB event=RECV id=2221801501 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:42.036 device=RB event=FWD id=2221801501 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:42.037 device=RB event=RECV id=2221801501 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:42.037 device=RB event=FWD id=2221801501 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:42.091 device=RB event=RECV id=2221801502 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:42.091 device=RB event=FWD id=2221801502 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:42.093 device=RB event=RECV id=2221801502 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:42.094 device=RB event=FWD id=2221801502 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.143 device=RB event=RECV id=2221801503 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.144 device=RB event=FWD id=2221801503 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.146 device=RB event=RECV id=2221801503 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.146 device=RB event=FWD id=2221801503 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.147 device=RB event=RECV id=2221801504 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.148 device=RB event=FWD id=2221801504 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.149 device=RB event=RECV id=2221801504 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.149 device=RB event=FWD id=2221801504 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.199 device=RB event=RECV id=2221801505 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.199 device=RB event=FWD id=2221801505 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.200 device=RB event=RECV id=2221801505 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.200 device=RB event=FWD id=2221801505 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.252 device=RB event=RECV id=2221801506 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.252 device=RB event=FWD id=2221801506 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.253 device=RB event=RECV id=2221801506 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.253 device=RB event=FWD id=2221801506 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.303 device=RB event=RECV id=2221801507 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.303 device=RB event=FWD id=2221801507 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.303 device=RB event=RECV id=2221801507 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.304 device=RB event=FWD id=2221801507 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:43.304 device=RB event=DROP id=2221801507 type=ACK src=2 dst=1 hop=14 next_hop=RA note=link loss RB->RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.305 device=RB event=RECV id=2221801507 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.305 device=RB event=FWD id=2221801507 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.307 device=RB event=RECV id=2221801507 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.307 device=RB event=FWD id=2221801507 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.308 device=RB event=RECV id=2221801508 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.308 device=RB event=FWD id=2221801508 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.309 device=RB event=RECV id=2221801508 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.310 device=RB event=FWD id=2221801508 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.364 device=RB event=RECV id=2221801509 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.365 device=RB event=FWD id=2221801509 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.367 device=RB event=RECV id=2221801509 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.367 device=RB event=FWD id=2221801509 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.414 device=RB event=RECV id=2221801510 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.415 device=RB event=FWD id=2221801510 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.416 device=RB event=RECV id=2221801510 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.416 device=RB event=FWD id=2221801510 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:44.416 device=RB event=DROP id=2221801510 type=ACK src=2 dst=1 hop=14 next_hop=RA note=link loss RB->RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:45.417 device=RB event=RECV id=2221801510 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:45.418 device=RB event=FWD id=2221801510 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:45.420 device=RB event=RECV id=2221801510 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:45.420 device=RB event=FWD id=2221801510 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:45.421 device=RB event=RECV id=2221801511 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:45.422 device=RB event=FWD id=2221801511 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:45.423 device=RB event=RECV id=2221801511 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:45.423 device=RB event=FWD id=2221801511 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:45.423 device=RB event=DROP id=2221801511 type=ACK src=2 dst=1 hop=14 next_hop=RA note=link loss RB->RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.423 device=RB event=RECV id=2221801511 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.424 device=RB event=FWD id=2221801511 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.425 device=RB event=RECV id=2221801511 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.425 device=RB event=FWD id=2221801511 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.426 device=RB event=RECV id=2221801512 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.426 device=RB event=FWD id=2221801512 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.427 device=RB event=RECV id=2221801512 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.428 device=RB event=FWD id=2221801512 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.482 device=RB event=RECV id=2221801513 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.483 device=RB event=FWD id=2221801513 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.484 device=RB event=RECV id=2221801513 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.484 device=RB event=FWD id=2221801513 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:46.484 device=RB event=DROP id=2221801513 type=ACK src=2 dst=1 hop=14 next_hop=RA note=link loss RB->RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.485 device=RB event=RECV id=2221801513 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.485 device=RB event=FWD id=2221801513 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.487 device=RB event=RECV id=2221801513 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.487 device=RB event=FWD id=2221801513 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.489 device=RB event=RECV id=2221801514 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.489 device=RB event=FWD id=2221801514 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.491 device=RB event=RECV id=2221801514 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.491 device=RB event=FWD id=2221801514 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.542 device=RB event=RECV id=2221801515 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.543 device=RB event=FWD id=2221801515 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.545 device=RB event=RECV id=2221801515 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.545 device=RB event=FWD id=2221801515 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.595 device=RB event=RECV id=2221801516 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.595 device=RB event=FWD id=2221801516 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.597 device=RB event=RECV id=2221801516 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.597 device=RB event=FWD id=2221801516 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.644 device=RB event=RECV id=2221801517 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.645 device=RB event=FWD id=2221801517 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.646 device=RB event=RECV id=2221801517 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.646 device=RB event=FWD id=2221801517 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.694 device=RB event=RECV id=2221801518 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.695 device=RB event=FWD id=2221801518 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.696 device=RB event=RECV id=2221801518 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:47.696 device=RB event=FWD id=2221801518 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.747 device=RB event=RECV id=2221801519 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.747 device=RB event=FWD id=2221801519 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.749 device=RB event=RECV id=2221801519 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.749 device=RB event=FWD id=2221801519 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.751 device=RB event=RECV id=2221801520 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.751 device=RB event=FWD id=2221801520 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.752 device=RB event=RECV id=2221801520 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.752 device=RB event=FWD id=2221801520 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.807 device=RB event=RECV id=2221801521 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.807 device=RB event=FWD id=2221801521 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.809 device=RB event=RECV id=2221801521 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.810 device=RB event=FWD id=2221801521 type=ACK src=2 dst=1 hop=14 next_hop=RA
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.854 device=RB event=RECV id=2221801522 type=DATA src=1 dst=2 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.854 device=RB event=FWD id=2221801522 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.856 device=RB event=RECV id=2221801522 type=ACK src=2 dst=1 hop=15
+run=stop-and-wait_loss5_seed1 time=2026-12-01T15:27:48.856 device=RB event=FWD id=2221801522 type=ACK src=2 dst=1 hop=14 next_hop=RA

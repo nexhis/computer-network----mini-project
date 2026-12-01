@@ -1,0 +1,105 @@
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:55.790 device=H2 event=DELIVER id=3532390401 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=1 text='msg 1'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:55.790 device=H2 event=SEND id=3532390401 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:55.844 device=H2 event=DELIVER id=3532390402 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=2 text='msg 2'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:55.844 device=H2 event=SEND id=3532390402 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:55.894 device=H2 event=DELIVER id=3532390403 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=3 text='msg 3'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:55.894 device=H2 event=SEND id=3532390403 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:55.944 device=H2 event=DELIVER id=3532390404 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=4 text='msg 4'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:55.944 device=H2 event=SEND id=3532390404 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:55.994 device=H2 event=DELIVER id=3532390405 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=5 text='msg 5'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:55.994 device=H2 event=SEND id=3532390405 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:56.045 device=H2 event=DELIVER id=3532390406 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=6 text='msg 6'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:56.045 device=H2 event=SEND id=3532390406 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:56.090 device=H2 event=DELIVER id=3532390407 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=7 text='msg 7'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:56.091 device=H2 event=SEND id=3532390407 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:56.145 device=H2 event=DELIVER id=3532390408 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=8 text='msg 8'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:56.145 device=H2 event=SEND id=3532390408 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:56.196 device=H2 event=DELIVER id=3532390409 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=9 text='msg 9'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:56.196 device=H2 event=SEND id=3532390409 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.198 device=H2 event=DUP id=3532390409 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=9 sending ACK again
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.198 device=H2 event=SEND id=3532390409 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.201 device=H2 event=DELIVER id=3532390410 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=10 text='msg 10'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.201 device=H2 event=SEND id=3532390410 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.255 device=H2 event=DELIVER id=3532390411 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=11 text='msg 11'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.256 device=H2 event=SEND id=3532390411 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.305 device=H2 event=DELIVER id=3532390412 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=12 text='msg 12'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.306 device=H2 event=SEND id=3532390412 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.357 device=H2 event=DELIVER id=3532390413 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=13 text='msg 13'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.357 device=H2 event=SEND id=3532390413 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.404 device=H2 event=DELIVER id=3532390414 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=14 text='msg 14'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.404 device=H2 event=SEND id=3532390414 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.456 device=H2 event=DELIVER id=3532390415 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=15 text='msg 15'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.456 device=H2 event=SEND id=3532390415 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.504 device=H2 event=DELIVER id=3532390416 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=16 text='msg 16'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.504 device=H2 event=SEND id=3532390416 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.558 device=H2 event=DELIVER id=3532390417 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=17 text='msg 17'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.558 device=H2 event=SEND id=3532390417 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.607 device=H2 event=DELIVER id=3532390418 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=18 text='msg 18'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.607 device=H2 event=SEND id=3532390418 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.654 device=H2 event=DELIVER id=3532390419 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=19 text='msg 19'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:57.654 device=H2 event=SEND id=3532390419 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.710 device=H2 event=DELIVER id=3532390420 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=20 text='msg 20'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.710 device=H2 event=SEND id=3532390420 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.713 device=H2 event=DELIVER id=3532390421 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=21 text='msg 21'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.713 device=H2 event=SEND id=3532390421 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.769 device=H2 event=DELIVER id=3532390422 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=22 text='msg 22'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.769 device=H2 event=SEND id=3532390422 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.820 device=H2 event=DELIVER id=3532390423 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=23 text='msg 23'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.820 device=H2 event=SEND id=3532390423 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.870 device=H2 event=DELIVER id=3532390424 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=24 text='msg 24'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.870 device=H2 event=SEND id=3532390424 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.919 device=H2 event=DELIVER id=3532390425 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=25 text='msg 25'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.920 device=H2 event=SEND id=3532390425 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.970 device=H2 event=DELIVER id=3532390426 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=26 text='msg 26'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:27:59.970 device=H2 event=SEND id=3532390426 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.023 device=H2 event=DELIVER id=3532390427 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=27 text='msg 27'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.023 device=H2 event=SEND id=3532390427 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.026 device=H2 event=DELIVER id=3532390428 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=28 text='msg 28'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.027 device=H2 event=SEND id=3532390428 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.083 device=H2 event=DELIVER id=3532390429 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=29 text='msg 29'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.083 device=H2 event=SEND id=3532390429 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.132 device=H2 event=DELIVER id=3532390430 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=30 text='msg 30'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.132 device=H2 event=SEND id=3532390430 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.181 device=H2 event=DELIVER id=3532390431 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=31 text='msg 31'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.181 device=H2 event=SEND id=3532390431 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.227 device=H2 event=DELIVER id=3532390432 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=32 text='msg 32'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.228 device=H2 event=SEND id=3532390432 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.282 device=H2 event=DELIVER id=3532390433 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=33 text='msg 33'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.282 device=H2 event=SEND id=3532390433 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.332 device=H2 event=DELIVER id=3532390434 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=34 text='msg 34'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.332 device=H2 event=SEND id=3532390434 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.378 device=H2 event=DELIVER id=3532390435 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=35 text='msg 35'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.378 device=H2 event=SEND id=3532390435 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.428 device=H2 event=DELIVER id=3532390436 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=36 text='msg 36'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.428 device=H2 event=SEND id=3532390436 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.478 device=H2 event=DELIVER id=3532390437 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=37 text='msg 37'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.478 device=H2 event=SEND id=3532390437 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.532 device=H2 event=DELIVER id=3532390438 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=38 text='msg 38'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.533 device=H2 event=SEND id=3532390438 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.578 device=H2 event=DELIVER id=3532390439 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=39 text='msg 39'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.578 device=H2 event=SEND id=3532390439 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.629 device=H2 event=DELIVER id=3532390440 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=40 text='msg 40'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.629 device=H2 event=SEND id=3532390440 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.682 device=H2 event=DELIVER id=3532390441 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=41 text='msg 41'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.682 device=H2 event=SEND id=3532390441 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.733 device=H2 event=DELIVER id=3532390442 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=42 text='msg 42'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.733 device=H2 event=SEND id=3532390442 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.783 device=H2 event=DELIVER id=3532390443 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=43 text='msg 43'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.783 device=H2 event=SEND id=3532390443 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.832 device=H2 event=DELIVER id=3532390444 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=44 text='msg 44'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.832 device=H2 event=SEND id=3532390444 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.882 device=H2 event=DELIVER id=3532390445 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=45 text='msg 45'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.882 device=H2 event=SEND id=3532390445 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.932 device=H2 event=DELIVER id=3532390446 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=46 text='msg 46'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.932 device=H2 event=SEND id=3532390446 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.983 device=H2 event=DELIVER id=3532390447 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=47 text='msg 47'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:01.983 device=H2 event=SEND id=3532390447 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:02.029 device=H2 event=DELIVER id=3532390448 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=48 text='msg 48'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:02.029 device=H2 event=SEND id=3532390448 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:02.082 device=H2 event=DELIVER id=3532390449 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=49 text='msg 49'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:02.082 device=H2 event=SEND id=3532390449 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:02.131 device=H2 event=DELIVER id=3532390450 type=DATA src=1 dst=2 hop=13 note=run=53900 seq=50 text='msg 50'
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:02.132 device=H2 event=SEND id=3532390450 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:02.132 device=H2 event=WAIT_AFTER_LAST note=last message delivered, staying up 6s
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:08.132 device=H2 event=CLOSED note=delivered 50 messages
+run=stop-and-wait_loss5_seed2 time=2026-12-01T15:28:08.133 device=H2 event=SUMMARY note=mode=stop-and-wait run_id=53900 total=50 delivered=50 complete=yes duplicates=1

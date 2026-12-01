@@ -66,9 +66,10 @@ def receive_packet(device_name, config, server_socket):
     return packet
 
 
-def send_echo(device_name, config, server_socket, destination, message):
+def send_echo(device_name, config, server_socket, destination, message, timeout=RESPONSE_TIMEOUT):
     source = config[device_name]["vaddr"]
     msg_id = time.time_ns() & 0xFFFFFFFF
+    sent_at = time.monotonic()
     request = Packet(
         src=source,
         dst=destination,
@@ -78,9 +79,8 @@ def send_echo(device_name, config, server_socket, destination, message):
         payload=message.encode(),
     )
     if not send_to_router(device_name, config, server_socket, request):
-        return
+        return None
 
-    timeout = RESPONSE_TIMEOUT
     deadline = time.monotonic() + timeout
     while True:
         remaining = deadline - time.monotonic()
@@ -102,8 +102,91 @@ def send_echo(device_name, config, server_socket, destination, message):
             and packet.msg_type == ECHO_REPLY
             and packet.msg_id == msg_id
         ):
-            log_event(device_name, "OK", packet, note=f"matching reply from {destination}")
-            return
+            rtt_ms = (time.monotonic() - sent_at) * 1000
+            payload_matches = packet.payload == message.encode()
+            payload_status = "MATCH" if payload_matches else "MISMATCH"
+            log_event(
+                device_name,
+                "OK",
+                packet,
+                note=f"matching reply from {destination} rtt={rtt_ms:.3f}ms payload={payload_status}",
+            )
+            return rtt_ms, payload_matches
+
+
+def run_comparison(
+    device_name,
+    config,
+    server_socket,
+    destination,
+    message,
+    timeout,
+    count,
+    interval,
+    route_label,
+):
+    rtts = []
+    received = 0
+    payload_matches = 0
+
+    for attempt in range(1, count + 1):
+        log_event(
+            device_name,
+            "TEST",
+            note=f"route={route_label} attempt={attempt}/{count} dst={destination}",
+        )
+        result = send_echo(
+            device_name,
+            config,
+            server_socket,
+            destination,
+            message,
+            timeout,
+        )
+        if result is not None:
+            rtt_ms, payload_matches_request = result
+            received += 1
+            rtts.append(rtt_ms)
+            payload_matches += payload_matches_request
+
+        if interval > 0 and attempt < count:
+            time.sleep(interval)
+
+    lost = count - received
+    success_rate = received / count * 100
+    loss_rate = lost / count * 100
+    payload_mismatches = received - payload_matches
+    minimum_rtt = min(rtts) if rtts else None
+    average_rtt = sum(rtts) / len(rtts) if rtts else None
+    maximum_rtt = max(rtts) if rtts else None
+
+    def format_rtt(value):
+        return f"{value:.3f}ms" if value is not None else "N/A"
+
+    stats = {
+        "sent": count,
+        "received": received,
+        "lost": lost,
+        "success_rate": success_rate,
+        "loss_rate": loss_rate,
+        "payload_matches": payload_matches,
+        "payload_mismatches": payload_mismatches,
+        "min_rtt_ms": minimum_rtt,
+        "avg_rtt_ms": average_rtt,
+        "max_rtt_ms": maximum_rtt,
+    }
+    log_event(
+        device_name,
+        "SUMMARY",
+        note=(
+            f"route={route_label} sent={count} received={received} lost={lost} "
+            f"success={success_rate:.1f}% loss={loss_rate:.1f}% "
+            f"payload_match={payload_matches} payload_mismatch={payload_mismatches} "
+            f"min_rtt={format_rtt(minimum_rtt)} avg_rtt={format_rtt(average_rtt)} "
+            f"max_rtt={format_rtt(maximum_rtt)}"
+        ),
+    )
+    return stats
 
 
 """
@@ -120,7 +203,8 @@ def run_transfer(device_name, config, server_socket, args):
 
     stats = reliable.send_reliable(
         device_name, config, server_socket, args.send_to, messages, run_id,
-        timeout=args.timeout, max_retries=args.max_retries,
+        timeout=args.timeout if args.timeout is not None else reliable.DEFAULT_TIMEOUT,
+        max_retries=args.max_retries,
     )
 
     log_event(device_name, "SUMMARY", note=reliable.summary_line(stats))
@@ -138,15 +222,34 @@ def main():
     #reliable transfer (Track B), with --send-to this replaces the echo probe
     parser.add_argument("--reliable", action="store_true", help="send --count messages with stop-and-wait")
     parser.add_argument("--count", type=int, default=10, help="how many generated messages to send")
-    parser.add_argument("--timeout", type=float, default=1.0, help="seconds to wait for an ACK")
+    parser.add_argument(
+        "--timeout",
+        type=float,
+        help="seconds to wait for an ACK or echo reply (defaults differ by mode)",
+    )
     parser.add_argument("--max-retries", type=int, default=5, help="retransmissions per message before failing")
     parser.add_argument("--run-id", type=int, help="16 bit run id (default: taken from the clock)")
+    parser.add_argument(
+        "--compare",
+        action="store_true",
+        help="send repeated echo probes and report route comparison statistics",
+    )
+    parser.add_argument("--interval", type=float, default=0.1, help="seconds between comparison probes")
+    parser.add_argument("--route-label", default="configured", help="label for this route in the summary")
     args = parser.parse_args()
 
     if not 1 <= args.count <= 65535:
         parser.error("--count must be 1..65535")
     if args.run_id is not None and not 0 <= args.run_id <= 65535:
         parser.error("--run-id must be 0..65535")
+    if args.timeout is not None and args.timeout <= 0:
+        parser.error("--timeout must be greater than zero")
+    if args.interval < 0:
+        parser.error("--interval cannot be negative")
+    if args.compare and args.reliable:
+        parser.error("--compare and --reliable cannot be used together")
+    if args.compare and args.send_to is None:
+        parser.error("--compare requires --send-to")
 
     device_name, config, server_socket = start(args.device_name, "host", args.run)
     if args.send_to is not None:
@@ -158,12 +261,27 @@ def main():
             run_transfer(device_name, config, server_socket, args)
             return
 
+        if args.compare:
+            run_comparison(
+                device_name,
+                config,
+                server_socket,
+                args.send_to,
+                args.message,
+                args.timeout if args.timeout is not None else RESPONSE_TIMEOUT,
+                args.count,
+                args.interval,
+                args.route_label,
+            )
+            return
+
         send_echo(
             device_name,
             config,
             server_socket,
             args.send_to,
             args.message,
+            args.timeout if args.timeout is not None else RESPONSE_TIMEOUT,
         )
         return
 

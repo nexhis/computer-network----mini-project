@@ -61,12 +61,22 @@ class FakeNetwork:
 RUN RELIABLE
 - Runs the sender against a FakeNetwork
 """
-def run_reliable(network, count=5, max_retries=3):
+def run_reliable(network, count=5, max_retries=3, **options):
     with mock.patch.object(reliable, "send_to_router", network.send), \
          mock.patch.object(reliable, "receive_packet", network.receive):
         return reliable.send_reliable("H1", CONFIG, mock.Mock(), RECEIVER,
                                       reliable.generate_messages(count), run_id=7,
-                                      timeout=0.01, max_retries=max_retries)
+                                      timeout=0.01, max_retries=max_retries, **options)
+
+
+"""
+RUN BEST EFFORT
+- Runs the best-effort sender against a FakeNetwork, no rate limit so the test is fast
+"""
+def run_best_effort(network, count=5):
+    with mock.patch.object(reliable, "send_to_router", network.send):
+        return reliable.send_best_effort("H1", CONFIG, mock.Mock(), RECEIVER,
+                                         reliable.generate_messages(count), run_id=7, rate=None)
 
 
 class TestStopAndWait(unittest.TestCase):
@@ -122,6 +132,59 @@ class TestStopAndWait(unittest.TestCase):
         stats = run_reliable(network, count=3)
         self.assertEqual(stats["status"], "DONE")
         self.assertEqual(stats["retransmissions"], 0)
+
+    def test_drop_data_seq_loses_only_the_first_send(self):
+        network = FakeNetwork()
+        stats = run_reliable(network, drop_data_seq=3)
+        self.assertEqual(stats["status"], "DONE")
+        self.assertEqual(network.delivered, reliable.generate_messages(5))
+        #seq 3 counts as sent twice (the lost one + the RETX), but only the RETX reached the network
+        self.assertEqual(stats["sent"], 6)
+        self.assertEqual(stats["retransmissions"], 1)
+        self.assertEqual(len(network.sent), 5)
+
+
+class TestBestEffort(unittest.TestCase):
+
+    def test_sends_each_message_once(self):
+        network = FakeNetwork()
+        stats = run_best_effort(network)
+        self.assertEqual(stats["status"], "SENT")
+        self.assertEqual(stats["mode"], "best-effort")
+        self.assertEqual([split_id(p.msg_id) for p in network.sent], [(7, s) for s in range(1, 6)])
+        self.assertEqual(stats["retransmissions"], 0)
+
+    def test_lost_message_is_not_sent_again(self):
+        network = FakeNetwork(drop_data_sends={2})
+        stats = run_best_effort(network)
+        self.assertEqual(stats["sent"], 5)
+        self.assertEqual(stats["retransmissions"], 0)
+        #msg 2 was lost and never comes back, the fake receiver only delivers in order so it stops at 1
+        self.assertNotIn(b"msg 2", network.delivered)
+
+
+class TestRate(unittest.TestCase):
+
+    def test_no_rate_means_no_wait(self):
+        with mock.patch.object(reliable.time, "sleep") as sleep:
+            self.assertEqual(reliable.wait_for_rate(5.0, None), 5.0)
+        sleep.assert_not_called()
+
+    def test_waits_until_next_time(self):
+        #now is 100.0, the next message may go at 100.05, rate 10/s -> next one at 100.15
+        with mock.patch.object(reliable.time, "monotonic", return_value=100.0), \
+             mock.patch.object(reliable.time, "sleep") as sleep:
+            next_time = reliable.wait_for_rate(100.05, 10)
+        sleep.assert_called_once()
+        self.assertAlmostEqual(sleep.call_args.args[0], 0.05)
+        self.assertAlmostEqual(next_time, 100.15)
+
+    def test_no_wait_when_already_late(self):
+        with mock.patch.object(reliable.time, "monotonic", return_value=100.0), \
+             mock.patch.object(reliable.time, "sleep") as sleep:
+            next_time = reliable.wait_for_rate(99.0, 10)
+        sleep.assert_not_called()
+        self.assertAlmostEqual(next_time, 100.1)
 
 
 if __name__ == "__main__":

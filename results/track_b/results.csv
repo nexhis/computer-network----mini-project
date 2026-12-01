@@ -1,0 +1,13 @@
+mode,loss,seed,messages,delivered,fraction,complete,retransmissions,sent,elapsed,sender_status
+best-effort,0.0,1,50,50,1.0,yes,0,50,2.456,SENT
+best-effort,0.0,2,50,50,1.0,yes,0,50,2.451,SENT
+best-effort,0.0,3,50,50,1.0,yes,0,50,2.456,SENT
+best-effort,0.05,1,50,44,0.88,no,0,50,2.456,SENT
+best-effort,0.05,2,50,47,0.94,no,0,50,2.455,SENT
+best-effort,0.05,3,50,48,0.96,no,0,50,2.456,SENT
+stop-and-wait,0.0,1,50,50,1.0,yes,0,50,2.457,DONE
+stop-and-wait,0.0,2,50,50,1.0,yes,0,50,2.458,DONE
+stop-and-wait,0.0,3,50,50,1.0,yes,0,50,2.46,DONE
+stop-and-wait,0.05,1,50,50,1.0,yes,11,61,13.067,DONE
+stop-and-wait,0.05,2,50,50,1.0,yes,4,54,6.345,DONE
+stop-and-wait,0.05,3,50,50,1.0,yes,3,53,5.346,DONE

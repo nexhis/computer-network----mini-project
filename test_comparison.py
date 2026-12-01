@@ -77,6 +77,9 @@ class TestEchoComparison(unittest.TestCase):
             send_to=2,
             timeout=None,
             max_retries=5,
+            best_effort=False,
+            rate=None,
+            drop_data_seq=None,
         )
         server_socket = Mock()
         stats = {"status": "DONE"}

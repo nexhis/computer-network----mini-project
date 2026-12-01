@@ -36,7 +36,7 @@ Every packet is a 10 byte header + the payload:
 | src | 2 bytes | vaddr of who sent it |
 | dst | 2 bytes | vaddr of who it's for |
 | hop_limit | 1 byte | how many more routers the packet can go through |
-| msg_type | 1 byte | 1 = DATA, 2 = ECHO_REQUEST, 3 = ECHO_REPLY |
+| msg_type | 1 byte | 1 = DATA, 2 = ECHO_REQUEST, 3 = ECHO_REPLY, 4 = ACK (added for Track B) |
 | msg_id | 4 bytes | id of the message, a reply uses the same id |
 | payload | the rest | the actual data (bytes) |
 
@@ -59,7 +59,7 @@ All of this is in packet.py. encode() turns a Packet into bytes and decode() tur
 1. if it is bigger than 2048 bytes it is rejected
 2. if it is smaller than 10 bytes it is rejected, because there isn't even a full header
 3. the 5 header fields are read from the first 10 bytes
-4. if msg_type is not 1, 2 or 3 it is rejected
+4. if msg_type is not 1, 2, 3 or 4 it is rejected
 5. everything after the header becomes the payload. Routers apply the
    hop-limit forwarding rule so the drop is logged with its specific reason.
 
@@ -191,7 +191,7 @@ Every device logs one line per event, with this information:
 - `run`: the run name, given with `--run` (default `run`)
 - `time`: date and time with milliseconds
 - `device`: who wrote the line
-- `event`: SEND, RECV, FWD, DROP, TIMEOUT, OK, TEST, SUMMARY or CONDITION
+- `event`: SEND, RECV, FWD, DROP, TIMEOUT, OK, TEST, SUMMARY or CONDITION. Track B adds RETX, IGNORE, FAIL, DONE on the sender and DELIVER, DUP, OBSERVE, WAIT_AFTER_LAST, CLOSED on the receiver
 - `id`, `type`, `src`, `dst`, `hop`: the packet's message id, message type, virtual source, virtual destination and hop limit
 - `next_hop`: where the packet was sent (on SEND, FWD and link DROP lines)
 - `note`: the reason for a DROP, the payload on a RECV, etc.
@@ -210,6 +210,124 @@ To follow one request and its reply through every device, search all the log fil
 grep -h "id=<message id> " logs/demo1/*.log | sort -s -k2,2
 ```
 
+## Reliable transfer (Track B)
+
+For the extension we picked reliable transfer. The core network is best effort: if a packet gets lost, it's just gone. Here we added stop-and-wait on top of it, so a list of numbered messages always arrives, once each and in the right order, even if some packets are lost on the way.
+
+### The idea
+
+The sender (H1) sends one message and then waits for an ACK from the receiver (H2). Only when the ACK comes back does it send the next message, so there is never more than one message "in the air". If no ACK comes back in time (1 second by default), the sender guesses something got lost and sends the same message again. After 5 tries without an answer it gives up and says so, so it never waits forever.
+
+We didn't want to change the header for this, so we reused the 4 byte message id. The top 2 bytes are the **run id** and the bottom 2 bytes are the **sequence number** (`make_id()` and `split_id()` in packet.py). The run id is different for every transfer, so the receiver can tell an old leftover packet from a new transfer. The payload of a DATA message starts with `<seq>/<total>|`, so the receiver knows which message is the last one. An ACK has the same message id as the DATA it answers and an empty payload. The routers don't care about any of this, for them it's just another packet.
+
+The messages themselves are generated (`msg 1`, `msg 2`, ...), the assignment said that's enough and we didn't need a file transfer.
+
+### Sender states (reliable.py)
+
+| State | What happens |
+|---|---|
+| SEND(seq) | send DATA for this seq, start the timer, go to WAIT_ACK |
+| WAIT_ACK | the right ACK arrives → go to SEND(seq+1), or DONE if it was the last one |
+| WAIT_ACK | the timer runs out and we still have retries → RETX (send the same DATA again), keep waiting |
+| WAIT_ACK | the timer runs out and no retries are left → FAILED, stop |
+| WAIT_ACK | an old or duplicate ACK arrives → ignore it (logged as IGNORE), the timer is not restarted |
+
+### Receiver states (receiver.py)
+
+| State | What happens |
+|---|---|
+| EXPECTING n | seq == n → deliver it, ACK it, now expect n+1 |
+| | seq < n → it's a duplicate (our ACK got lost), ACK it again but don't deliver it twice |
+| | seq > n → can't really happen with stop-and-wait, drop it |
+| WAIT_AFTER_LAST | the last message was delivered, but we stay up for 6 more seconds |
+| CLOSED | the 6 seconds are over, the receiver stops |
+
+The WAIT_AFTER_LAST part was the tricky one. If the ACK for the last message gets lost, the sender will send the last message again, but if the receiver had already quit, nobody would answer and the sender would fail even though everything arrived. So the receiver hangs around for a while, kind of like TIME_WAIT in TCP. 6 seconds is the sender's worst case (1s timeout x 5 retries = 5s) plus 1 second to be safe.
+
+### Running it by hand
+
+Start the four routers like before, then the receiver and the sender in two more terminals:
+
+```
+python3 receiver.py H2 --run tb1
+python3 host.py H1 --send-to 2 --reliable --count 10 --run tb1
+```
+
+Useful options on the sender:
+- `--timeout 1.0` seconds to wait for an ACK, `--max-retries 5` retransmissions before giving up
+- `--rate 20` at most this many new messages per second (it's used by both modes so the comparison is fair)
+- `--drop-data-seq 3` pretend the first send of message 3 got lost, to test a lost DATA
+
+And on the receiver:
+- `--drop-ack-seq last` (or a number) pretend the first ACK for that message got lost, to test a lost ACK
+
+At the end both sides log a SUMMARY line, for example:
+
+```
+device=H1 event=SUMMARY note=mode=stop-and-wait run_id=34770 status=DONE messages=10 acked=10 sent=11 retransmissions=1 elapsed=1.461s
+device=H2 event=SUMMARY note=mode=stop-and-wait run_id=34770 total=10 delivered=10 complete=yes duplicates=1
+```
+
+### Best effort, the thing we compare against
+
+To have something to compare with, the sender also has a best effort mode. It sends the same DATA packets, but each one only once, at the same max rate, and it doesn't wait for any ACKs:
+
+```
+python3 receiver.py H2 --best-effort --run tb2
+python3 host.py H1 --send-to 2 --best-effort --count 10 --run tb2
+```
+
+In this mode the receiver doesn't send ACKs and accepts messages even if there are gaps. Since lost messages never come back, it can't wait for them forever, so it stops 5 seconds after the first message arrives (`--observe 5`). That's enough for 50 messages at 20 per second.
+
+### Checking that it works (evidence_b.py)
+
+```
+python3 evidence_b.py
+```
+
+This runs the four cases the assignment asks for through the real routers (no random loss, so they come out the same every time) and checks the result of each one:
+
+1. **no loss**: all 10 messages delivered in order, no retransmissions, no duplicates
+2. **lost DATA** (`--drop-data-seq 3`): the sender times out on message 3, sends it again, and the transfer still finishes
+3. **lost final ACK** (`--drop-ack-seq last`): the sender resends message 10, the receiver (still in WAIT_AFTER_LAST) sees a duplicate, ACKs it again and doesn't deliver it twice
+4. **unreachable destination** (no receiver running): the sender tries 1 + 5 times and then fails after about 6 seconds
+
+It writes `results/track_b/evidence.md` with PASS/FAIL for each case and the important log lines in time order. The full logs are in `results/track_b/evidence_<case>/logs/`.
+
+### Comparison: best effort vs stop-and-wait (compare_b.py)
+
+```
+python3 compare_b.py
+```
+
+This runs both modes with 0% and 5% loss, 3 times each (seeds 1, 2, 3), so 12 runs. It takes about 2 minutes. Everything else stays the same in all runs:
+
+- 50 messages, max 20 messages per second
+- path H1 - RA - RB - RD - H2, no added delay
+- the loss is on the RA <-> RB link pair, both directions (RB -> RA uses seed + 100 so the two directions don't lose the same packet numbers). This means DATA and ACKs can both get lost.
+- stop-and-wait: 1 second timeout, 5 retries. Best effort: 5 second observation timeout at the receiver
+
+Each run gets its own folder `results/track_b/<mode>_loss<N>_seed<S>/` with the topology.json it used and its logs. The numbers end up in `results/track_b/results.csv` (one line per run) and `results/track_b/summary.md` (average and min-max per condition).
+
+What we measure:
+- **delivered**: how many *different* messages the receiver got, as a fraction of 50 (duplicates don't count)
+- **complete**: did all 50 arrive, in order
+- **retransmissions**: how many times the sender had to resend something
+- **elapsed**: time at the sender from the first send until it's done (stop-and-wait) or until it sent the last message (best effort)
+
+Our results (average, with min-max over the 3 runs):
+
+| Mode | Loss | Delivered | Complete runs | Retransmissions | Elapsed (s) |
+|---|---|---|---|---|---|
+| best effort | 0% | 1.00 | 3/3 | 0 | 2.45 |
+| best effort | 5% | 0.93 (0.88-0.96) | 0/3 | 0 | 2.46 |
+| stop-and-wait | 0% | 1.00 | 3/3 | 0 | 2.46 |
+| stop-and-wait | 5% | 1.00 | 3/3 | 6.0 (3-11) | 8.25 (5.35-13.07) |
+
+With no loss the two modes look the same. Even the time is the same, which surprised us a bit at first, but it makes sense: on one laptop an ACK comes back after a few milliseconds, long before the 20 msg/s rate allows the next message (one every 50 ms). So the rate is what slows us down, not the waiting for ACKs. On a link with a real delay, stop-and-wait would be slower even without loss, because it would have to wait a full round trip for every message.
+
+With 5% loss the difference shows. Best effort lost between 2 and 6 messages each time and never got the full sequence through. Stop-and-wait got everything through every time, but it paid for it in time: every lost packet (DATA or ACK) costs a whole 1 second timeout before the resend, so the runs took 2 to 5 times longer, and the more packets were lost the longer it took (11 retransmissions → 13 seconds). That's the trade-off: stop-and-wait buys reliability with delay.
+
 ## Files
 - topology.json: all the devices, their vaddr, port, neighbors, routes and link conditions
 - network.py: loads and checks topology.json, opens the UDP socket for a device, and sends packets over a link (loss and delay)
@@ -217,3 +335,9 @@ grep -h "id=<message id> " logs/demo1/*.log | sort -s -k2,2
 - packet.py: the packet format, encode() and decode()
 - host.py / router.py: run hosts and routers, including echo requests and static forwarding
 - test_packet.py / test_forwarding.py / test_network.py: packet, forwarding and link condition tests
+- reliable.py: the Track B sender (stop-and-wait and best effort)
+- receiver.py: the Track B receiver
+- evidence_b.py: runs the four Track B test cases and writes results/track_b/evidence.md
+- compare_b.py: runs the best effort vs stop-and-wait comparison and writes results/track_b/results.csv and summary.md
+- test_reliable.py / test_receiver.py / test_comparison.py: tests for the sender, the receiver and the route comparison
+- results/track_b/: the results and logs of the Track B runs

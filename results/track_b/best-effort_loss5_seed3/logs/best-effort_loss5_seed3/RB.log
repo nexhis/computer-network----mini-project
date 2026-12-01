@@ -1,0 +1,97 @@
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:00.908 device=RB event=CONDITION next_hop=RA note=link=RB->RA loss=0.05 delay=0.0 seed=103
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:01.738 device=RB event=RECV id=4285071361 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:01.738 device=RB event=FWD id=4285071361 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:01.793 device=RB event=RECV id=4285071362 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:01.793 device=RB event=FWD id=4285071362 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:01.843 device=RB event=RECV id=4285071363 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:01.843 device=RB event=FWD id=4285071363 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:01.893 device=RB event=RECV id=4285071364 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:01.893 device=RB event=FWD id=4285071364 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:01.943 device=RB event=RECV id=4285071365 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:01.943 device=RB event=FWD id=4285071365 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:01.993 device=RB event=RECV id=4285071366 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:01.993 device=RB event=FWD id=4285071366 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.093 device=RB event=RECV id=4285071368 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.093 device=RB event=FWD id=4285071368 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.144 device=RB event=RECV id=4285071369 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.145 device=RB event=FWD id=4285071369 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.194 device=RB event=RECV id=4285071370 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.194 device=RB event=FWD id=4285071370 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.241 device=RB event=RECV id=4285071371 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.242 device=RB event=FWD id=4285071371 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.290 device=RB event=RECV id=4285071372 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.290 device=RB event=FWD id=4285071372 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.342 device=RB event=RECV id=4285071373 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.343 device=RB event=FWD id=4285071373 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.392 device=RB event=RECV id=4285071374 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.392 device=RB event=FWD id=4285071374 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.442 device=RB event=RECV id=4285071375 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.443 device=RB event=FWD id=4285071375 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.495 device=RB event=RECV id=4285071376 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.495 device=RB event=FWD id=4285071376 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.544 device=RB event=RECV id=4285071377 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.544 device=RB event=FWD id=4285071377 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.591 device=RB event=RECV id=4285071378 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.591 device=RB event=FWD id=4285071378 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.644 device=RB event=RECV id=4285071379 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.645 device=RB event=FWD id=4285071379 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.691 device=RB event=RECV id=4285071380 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.691 device=RB event=FWD id=4285071380 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.744 device=RB event=RECV id=4285071381 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.745 device=RB event=FWD id=4285071381 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.794 device=RB event=RECV id=4285071382 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.795 device=RB event=FWD id=4285071382 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.844 device=RB event=RECV id=4285071383 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.844 device=RB event=FWD id=4285071383 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.892 device=RB event=RECV id=4285071384 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.893 device=RB event=FWD id=4285071384 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.944 device=RB event=RECV id=4285071385 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:02.945 device=RB event=FWD id=4285071385 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.044 device=RB event=RECV id=4285071387 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.044 device=RB event=FWD id=4285071387 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.091 device=RB event=RECV id=4285071388 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.092 device=RB event=FWD id=4285071388 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.142 device=RB event=RECV id=4285071389 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.143 device=RB event=FWD id=4285071389 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.195 device=RB event=RECV id=4285071390 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.195 device=RB event=FWD id=4285071390 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.243 device=RB event=RECV id=4285071391 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.243 device=RB event=FWD id=4285071391 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.294 device=RB event=RECV id=4285071392 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.295 device=RB event=FWD id=4285071392 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.343 device=RB event=RECV id=4285071393 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.344 device=RB event=FWD id=4285071393 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.394 device=RB event=RECV id=4285071394 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.394 device=RB event=FWD id=4285071394 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.443 device=RB event=RECV id=4285071395 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.443 device=RB event=FWD id=4285071395 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.492 device=RB event=RECV id=4285071396 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.492 device=RB event=FWD id=4285071396 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.545 device=RB event=RECV id=4285071397 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.545 device=RB event=FWD id=4285071397 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.591 device=RB event=RECV id=4285071398 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.592 device=RB event=FWD id=4285071398 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.639 device=RB event=RECV id=4285071399 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.640 device=RB event=FWD id=4285071399 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.692 device=RB event=RECV id=4285071400 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.693 device=RB event=FWD id=4285071400 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.744 device=RB event=RECV id=4285071401 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.745 device=RB event=FWD id=4285071401 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.794 device=RB event=RECV id=4285071402 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.794 device=RB event=FWD id=4285071402 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.844 device=RB event=RECV id=4285071403 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.844 device=RB event=FWD id=4285071403 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.890 device=RB event=RECV id=4285071404 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.890 device=RB event=FWD id=4285071404 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.944 device=RB event=RECV id=4285071405 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.944 device=RB event=FWD id=4285071405 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.994 device=RB event=RECV id=4285071406 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:03.995 device=RB event=FWD id=4285071406 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:04.044 device=RB event=RECV id=4285071407 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:04.045 device=RB event=FWD id=4285071407 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:04.091 device=RB event=RECV id=4285071408 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:04.092 device=RB event=FWD id=4285071408 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:04.144 device=RB event=RECV id=4285071409 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:04.145 device=RB event=FWD id=4285071409 type=DATA src=1 dst=2 hop=14 next_hop=RD
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:04.194 device=RB event=RECV id=4285071410 type=DATA src=1 dst=2 hop=15
+run=best-effort_loss5_seed3 time=2026-12-01T15:27:04.194 device=RB event=FWD id=4285071410 type=DATA src=1 dst=2 hop=14 next_hop=RD

@@ -1,0 +1,27 @@
+run=wireshark time=2026-12-04T22:05:07.911 device=RA event=CONDITION next_hop=RB note=link=RA->RB loss=0.0 delay=0.0 seed=1
+run=wireshark time=2026-12-04T22:06:46.742 device=RA event=RECV id=1054826384 type=ECHO_REQUEST src=1 dst=2 hop=16
+run=wireshark time=2026-12-04T22:06:46.743 device=RA event=FWD id=1054826384 type=ECHO_REQUEST src=1 dst=2 hop=15 next_hop=RB
+run=wireshark time=2026-12-04T22:06:46.748 device=RA event=RECV id=1054826384 type=ECHO_REPLY src=2 dst=1 hop=14
+run=wireshark time=2026-12-04T22:06:46.748 device=RA event=FWD id=1054826384 type=ECHO_REPLY src=2 dst=1 hop=13 next_hop=H1
+run=wireshark time=2026-12-04T22:10:45.340 device=RA event=RECV id=3000696833 type=DATA src=1 dst=2 hop=16
+run=wireshark time=2026-12-04T22:10:45.340 device=RA event=FWD id=3000696833 type=DATA src=1 dst=2 hop=15 next_hop=RB
+run=wireshark time=2026-12-04T22:10:45.424 device=RA event=RECV id=3000696833 type=ACK src=2 dst=1 hop=14
+run=wireshark time=2026-12-04T22:10:45.424 device=RA event=FWD id=3000696833 type=ACK src=2 dst=1 hop=13 next_hop=H1
+run=wireshark time=2026-12-04T22:10:45.439 device=RA event=RECV id=3000696834 type=DATA src=1 dst=2 hop=16
+run=wireshark time=2026-12-04T22:10:45.440 device=RA event=FWD id=3000696834 type=DATA src=1 dst=2 hop=15 next_hop=RB
+run=wireshark time=2026-12-04T22:10:45.460 device=RA event=RECV id=3000696834 type=ACK src=2 dst=1 hop=14
+run=wireshark time=2026-12-04T22:10:45.460 device=RA event=FWD id=3000696834 type=ACK src=2 dst=1 hop=13 next_hop=H1
+run=wireshark time=2026-12-04T22:10:45.490 device=RA event=RECV id=3000696835 type=DATA src=1 dst=2 hop=16
+run=wireshark time=2026-12-04T22:10:45.491 device=RA event=FWD id=3000696835 type=DATA src=1 dst=2 hop=15 next_hop=RB
+run=wireshark time=2026-12-04T22:10:45.496 device=RA event=RECV id=3000696835 type=ACK src=2 dst=1 hop=14
+run=wireshark time=2026-12-04T22:10:45.497 device=RA event=FWD id=3000696835 type=ACK src=2 dst=1 hop=13 next_hop=H1
+run=wireshark time=2026-12-04T22:10:45.539 device=RA event=RECV id=3000696836 type=DATA src=1 dst=2 hop=16
+run=wireshark time=2026-12-04T22:10:45.540 device=RA event=FWD id=3000696836 type=DATA src=1 dst=2 hop=15 next_hop=RB
+run=wireshark time=2026-12-04T22:10:45.544 device=RA event=RECV id=3000696836 type=ACK src=2 dst=1 hop=14
+run=wireshark time=2026-12-04T22:10:45.544 device=RA event=FWD id=3000696836 type=ACK src=2 dst=1 hop=13 next_hop=H1
+run=wireshark time=2026-12-04T22:10:45.590 device=RA event=RECV id=3000696837 type=DATA src=1 dst=2 hop=16
+run=wireshark time=2026-12-04T22:10:45.590 device=RA event=FWD id=3000696837 type=DATA src=1 dst=2 hop=15 next_hop=RB
+run=wireshark time=2026-12-04T22:10:46.601 device=RA event=RECV id=3000696837 type=DATA src=1 dst=2 hop=16
+run=wireshark time=2026-12-04T22:10:46.602 device=RA event=FWD id=3000696837 type=DATA src=1 dst=2 hop=15 next_hop=RB
+run=wireshark time=2026-12-04T22:10:46.606 device=RA event=RECV id=3000696837 type=ACK src=2 dst=1 hop=14
+run=wireshark time=2026-12-04T22:10:46.607 device=RA event=FWD id=3000696837 type=ACK src=2 dst=1 hop=13 next_hop=H1

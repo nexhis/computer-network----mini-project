@@ -1,0 +1,17 @@
+run=wireshark time=2026-12-04T22:06:46.745 device=H2 event=RECV id=1054826384 type=ECHO_REQUEST src=1 dst=2 hop=13 note=payload='hello'
+run=wireshark time=2026-12-04T22:06:46.746 device=H2 event=SEND id=1054826384 type=ECHO_REPLY src=2 dst=1 hop=16 next_hop=RD
+run=wireshark time=2026-12-04T22:10:45.397 device=H2 event=DELIVER id=3000696833 type=DATA src=1 dst=2 hop=13 note=run=45787 seq=1 text='msg 1'
+run=wireshark time=2026-12-04T22:10:45.398 device=H2 event=SEND id=3000696833 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=wireshark time=2026-12-04T22:10:45.442 device=H2 event=DELIVER id=3000696834 type=DATA src=1 dst=2 hop=13 note=run=45787 seq=2 text='msg 2'
+run=wireshark time=2026-12-04T22:10:45.442 device=H2 event=SEND id=3000696834 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=wireshark time=2026-12-04T22:10:45.493 device=H2 event=DELIVER id=3000696835 type=DATA src=1 dst=2 hop=13 note=run=45787 seq=3 text='msg 3'
+run=wireshark time=2026-12-04T22:10:45.494 device=H2 event=SEND id=3000696835 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=wireshark time=2026-12-04T22:10:45.542 device=H2 event=DELIVER id=3000696836 type=DATA src=1 dst=2 hop=13 note=run=45787 seq=4 text='msg 4'
+run=wireshark time=2026-12-04T22:10:45.542 device=H2 event=SEND id=3000696836 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=wireshark time=2026-12-04T22:10:45.592 device=H2 event=DELIVER id=3000696837 type=DATA src=1 dst=2 hop=13 note=run=45787 seq=5 text='msg 5'
+run=wireshark time=2026-12-04T22:10:45.592 device=H2 event=DROP id=3000696837 type=ACK src=2 dst=1 hop=16 note=ACK for seq=5 dropped on purpose
+run=wireshark time=2026-12-04T22:10:45.592 device=H2 event=WAIT_AFTER_LAST note=last message delivered, staying up 6s
+run=wireshark time=2026-12-04T22:10:46.604 device=H2 event=DUP id=3000696837 type=DATA src=1 dst=2 hop=13 note=run=45787 seq=5 sending ACK again
+run=wireshark time=2026-12-04T22:10:46.604 device=H2 event=SEND id=3000696837 type=ACK src=2 dst=1 hop=16 next_hop=RD
+run=wireshark time=2026-12-04T22:10:51.596 device=H2 event=CLOSED note=delivered 5 messages
+run=wireshark time=2026-12-04T22:10:51.597 device=H2 event=SUMMARY note=mode=stop-and-wait run_id=45787 total=5 delivered=5 complete=yes duplicates=1

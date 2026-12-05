@@ -1,0 +1,23 @@
+run=wireshark time=2026-12-04T22:06:46.741 device=H1 event=SEND id=1054826384 type=ECHO_REQUEST src=1 dst=2 hop=16 next_hop=RA
+run=wireshark time=2026-12-04T22:06:46.766 device=H1 event=RECV id=1054826384 type=ECHO_REPLY src=2 dst=1 hop=13 note=payload='hello'
+run=wireshark time=2026-12-04T22:06:46.767 device=H1 event=OK id=1054826384 type=ECHO_REPLY src=2 dst=1 hop=13 note=matching reply from 2 rtt=25.354ms payload=MATCH
+run=wireshark time=2026-12-04T22:10:45.339 device=H1 event=SEND id=3000696833 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=wireshark time=2026-12-04T22:10:45.425 device=H1 event=RECV id=3000696833 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=wireshark time=2026-12-04T22:10:45.425 device=H1 event=OK id=3000696833 type=DATA src=1 dst=2 hop=16 note=seq=1/5 acknowledged
+run=wireshark time=2026-12-04T22:10:45.438 device=H1 event=SEND id=3000696834 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=wireshark time=2026-12-04T22:10:45.460 device=H1 event=RECV id=3000696834 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=wireshark time=2026-12-04T22:10:45.461 device=H1 event=OK id=3000696834 type=DATA src=1 dst=2 hop=16 note=seq=2/5 acknowledged
+run=wireshark time=2026-12-04T22:10:45.489 device=H1 event=SEND id=3000696835 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=wireshark time=2026-12-04T22:10:45.497 device=H1 event=RECV id=3000696835 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=wireshark time=2026-12-04T22:10:45.498 device=H1 event=OK id=3000696835 type=DATA src=1 dst=2 hop=16 note=seq=3/5 acknowledged
+run=wireshark time=2026-12-04T22:10:45.539 device=H1 event=SEND id=3000696836 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=wireshark time=2026-12-04T22:10:45.545 device=H1 event=RECV id=3000696836 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=wireshark time=2026-12-04T22:10:45.545 device=H1 event=OK id=3000696836 type=DATA src=1 dst=2 hop=16 note=seq=4/5 acknowledged
+run=wireshark time=2026-12-04T22:10:45.589 device=H1 event=SEND id=3000696837 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=wireshark time=2026-12-04T22:10:46.599 device=H1 event=TIMEOUT id=3000696837 type=DATA src=1 dst=2 hop=16 note=seq=5 no ack after 1s
+run=wireshark time=2026-12-04T22:10:46.600 device=H1 event=RETX id=3000696837 type=DATA src=1 dst=2 hop=16 note=seq=5 retry 1/5
+run=wireshark time=2026-12-04T22:10:46.601 device=H1 event=SEND id=3000696837 type=DATA src=1 dst=2 hop=16 next_hop=RA
+run=wireshark time=2026-12-04T22:10:46.607 device=H1 event=RECV id=3000696837 type=ACK src=2 dst=1 hop=13 note=payload=''
+run=wireshark time=2026-12-04T22:10:46.607 device=H1 event=OK id=3000696837 type=DATA src=1 dst=2 hop=16 note=seq=5/5 acknowledged
+run=wireshark time=2026-12-04T22:10:46.608 device=H1 event=DONE note=run_id=45787 all 5 messages acknowledged
+run=wireshark time=2026-12-04T22:10:46.608 device=H1 event=SUMMARY note=mode=stop-and-wait run_id=45787 status=DONE messages=5 acked=5 sent=6 retransmissions=1 elapsed=1.269s

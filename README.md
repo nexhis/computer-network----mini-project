@@ -40,7 +40,7 @@ Every packet is a 10 byte header + the payload:
 | msg_id | 4 bytes | id of the message, a reply uses the same id |
 | payload | the rest | the actual data (bytes) |
 
-The header is packed with python's struct module using the format "!HHBBI", where ! means network byte order, H is 2 bytes, B is 1 byte and I is 4 bytes. A full packet can be at most 2048 bytes, so the payload can be at most 2038 bytes.
+The header is packed with python's struct module using the format "!HHBBI", where ! means network byte order, H is 2 bytes, B is 1 byte and I is 4 bytes. A full packet can be at most 1200 bytes (the limit from the assignment, header included), so the payload can be at most 1190 bytes.
 
 We only put the fields the assignment asked for, to keep it simple. We didn't add a length field because UDP already keeps every message separate (one sendto arrives as one recvfrom), so the payload is just everything after the header. The addresses are 2 bytes even though ours only go from 1 to 14, so there is room for more devices later. The msg_id is 4 bytes so we don't run out of ids.
 
@@ -56,7 +56,7 @@ The payload is kept as raw bytes. The network only moves bytes and doesn't care 
 
 All of this is in packet.py. encode() turns a Packet into bytes and decode() turns bytes back into a Packet. decode() checks the packet in this order:
 
-1. if it is bigger than 2048 bytes it is rejected
+1. if it is bigger than 1200 bytes it is rejected
 2. if it is smaller than 10 bytes it is rejected, because there isn't even a full header
 3. the 5 header fields are read from the first 10 bytes
 4. if msg_type is not 1, 2, 3 or 4 it is rejected
@@ -96,10 +96,10 @@ with the reason, and the device keeps running. For example:
 ```
 run=run time=2026-10-20T12:00:01.120 device=H1 event=RECV id=7 type=DATA src=2 dst=1 hop=16 note=payload='hello H1'
 run=run time=2026-10-20T12:00:02.310 device=H1 event=DROP note=packet too short: 7 bytes from ('127.0.0.1', 54974)
-run=run time=2026-10-20T12:00:03.450 device=H1 event=DROP note=packet too big: 2049 bytes from ('127.0.0.1', 54974)
+run=run time=2026-10-20T12:00:03.450 device=H1 event=DROP note=packet too big: 1201 bytes from ('127.0.0.1', 54974)
 ```
 
-One tricky part was catching packets that are too big. If we ask the socket for 2048 bytes and someone sends 3000, the operating system silently cuts it to 2048 and we would never know. So we ask for 2049 bytes. If we really get 2049, we know the packet was too big and we drop it.
+One tricky part was catching packets that are too big. If we ask the socket for 1200 bytes and someone sends 3000, the operating system silently cuts it to 1200 and we would never know. So we ask for 1201 bytes. If we really get 1201, we know the packet was too big and we drop it.
 
 ## About the message id
 

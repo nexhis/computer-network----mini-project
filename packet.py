@@ -15,7 +15,8 @@ PACKET FORMAT
 #! = network byte order, H = 2 bytes, B = 1 byte, I = 4 bytes
 HEADER_FORMAT = "!HHBBI"
 HEADER_SIZE = struct.calcsize(HEADER_FORMAT)
-MAX_PACKET_SIZE = 2048
+#assignment limit: whole UDP payload (header included) at most 1200 bytes
+MAX_PACKET_SIZE = 1200
 MAX_PAYLOAD_SIZE = MAX_PACKET_SIZE - HEADER_SIZE
 DEFAULT_HOP_LIMIT = 16
 
